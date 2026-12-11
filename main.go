@@ -5,14 +5,11 @@ import (
 	"go-ecommmerce-app/internal/api"
 	"log"
 
-	// "github.com/gofiber/fiber/v3"
 )
 
 
 
 func main() {
-
-	
 	cfg, err := config.SetupEnv()
 
 	if err != nil {
